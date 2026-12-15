@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · J.A.R.V.I.S. HawkMail</title>
+<style>
+  :root { --bg: #01040A; --panel: #061523; --edge: #1d4d66; --ice: #CFF6FF; --dim: rgba(207,246,255,.74); --arc: #3CE0FF; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ice); font: 17px/1.6 system-ui, "Segoe UI", sans-serif; }
+  main { max-width: 800px; margin: 0 auto; padding: 56px 24px 72px; }
+  h1 { font-weight: 300; font-size: 34px; letter-spacing: .03em; margin: 0 0 4px; }
+  .meta { color: var(--dim); margin: 0 0 30px; font-size: 15px; }
+  h2 { font-weight: 400; font-size: 21px; color: var(--arc); margin: 30px 0 8px; }
+  p, li { color: var(--dim); } ul { padding-left: 20px; } li { margin: 5px 0; }
+  .box { background: var(--panel); border: 1px solid var(--edge); padding: 16px 20px; }
+  a { color: var(--arc); } code { color: var(--ice); }
+</style>
+</head>
+<body>
+<main>
+  <h1>J.A.R.V.I.S. HawkMail · Privacy Policy</h1>
+  <p class="meta">Effective 15 December 2026 · <a href="index.html">About J.A.R.V.I.S. HawkMail</a></p>
+
+  <p>J.A.R.V.I.S. HawkMail ("the app") is a personal assistant that runs on its developer's own Windows PC and reads the
+    developer's own college Gmail account. It has one user: the developer. This policy explains how the app accesses,
+    uses, stores and shares Google user data.</p>
+
+  <div class="box"><p><strong>Limited Use.</strong> J.A.R.V.I.S. HawkMail's use and transfer of information received from
+    Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services
+    User Data Policy</a>, including the Limited Use requirements.</p></div>
+
+  <h2>1. Data the app accesses</h2>
+  <ul>
+    <li>Permission requested: <code>https://www.googleapis.com/auth/gmail.readonly</code> only. The app refuses any
+      sign-in that grants broader access (such as sending, modifying or deleting mail).</li>
+    <li>Message headers (sender, subject, date) of new inbox messages, and the full content of a message only when its
+      headers suggest an appointment, exam, meeting or deadline.</li>
+    <li>On first connection, at most the last 30 days of inbox messages (up to 100); after that, only new messages.</li>
+  </ul>
+
+  <h2>2. How the data is used</h2>
+  <ul>
+    <li>To recognise appointments, exams, meetings and deadlines, and changes or cancellations of them.</li>
+    <li>To remind the user about them and to answer the user's own questions about their email and schedule.</li>
+    <li>The data is not used for advertising, profiling, selling, or training artificial intelligence models, and is
+      not used for any purpose unrelated to these features.</li>
+  </ul>
+
+  <h2>3. How the data is stored</h2>
+  <ul>
+    <li>Everything is stored only on the user's own PC. There is no server, cloud database or account system.</li>
+    <li>Message bodies, Gmail's message previews and attachments are read in memory and <strong>never stored</strong>.</li>
+    <li>Kept: the event's category, date and time, status, and Gmail's message and thread identifiers. Titles,
+      locations, sender names and subjects are encrypted with Windows Data Protection, readable only by the user's own
+      Windows account on that PC.</li>
+    <li>Google's sign-in tokens are kept in Windows Credential Manager, never in files or logs.</li>
+  </ul>
+
+  <h2>4. Sharing and transfer</h2>
+  <ul>
+    <li>Google user data is not sold, rented or shared with anyone for any purpose other than delivering the user's own
+      reminders, as follows.</li>
+    <li>Short reminders written by the app from structured fields (for example "advising appointment tomorrow at
+      2:00 PM") are sent only to the user's own Telegram chat with the app's bot, and, if the user has switched
+      automatic calls on, spoken in a phone call to the user's own phone through Twilio, using Twilio's voice or Fish
+      Audio speech synthesis. These services carry the reminder to the user and receive no email content beyond it.</li>
+    <li>Email content is not sent to artificial intelligence services. The app's assistant keeps email out of any cloud
+      AI request unless the user explicitly enables that in its settings; it is disabled.</li>
+    <li>No data is disclosed to third parties except where required by law.</li>
+  </ul>
+
+  <h2>5. Retention and deletion</h2>
+  <ul>
+    <li>Stored records stay on the user's PC until the user deletes them.</li>
+    <li>The user can disconnect at any time with the app's <code>disconnect</code> command, which asks Google to revoke
+      the app's access and deletes the stored tokens, or by removing the app at
+      <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li>Deleting the app's data folder removes every stored record.</li>
+  </ul>
+
+  <h2>6. Security</h2>
+  <ul>
+    <li>Sign-in uses Google's OAuth with PKCE; the authorization is received only on the PC itself (127.0.0.1).</li>
+    <li>The app's network access is restricted to Google's Gmail and sign-in services for mail synchronisation.</li>
+  </ul>
+
+  <h2>7. Changes and contact</h2>
+  <p>Changes to this policy are published on this page with a new effective date. Questions:
+    <a href="mailto:takeactionjarvis@gmail.com">takeactionjarvis@gmail.com</a>.</p>
+</main>
+</body>
+</html>
